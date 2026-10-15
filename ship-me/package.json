@@ -1,0 +1,30 @@
+{
+  "name": "ship-me",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Ship Me — reverse-auction freight marketplace for Indonesia (Android + macOS + web)",
+  "workspaces": [
+    "shared",
+    "server",
+    "app"
+  ],
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "dev": "concurrently -k -n server,app -c blue,magenta \"npm:dev -w @shipme/server\" \"npm:dev -w @shipme/app\"",
+    "start": "npm run build -w @shipme/app && npm start -w @shipme/server",
+    "seed": "npm run seed -w @shipme/server",
+    "test": "npm test --workspaces --if-present",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "build": "npm run build -w @shipme/app",
+    "mac": "npm run electron:dist -w @shipme/app",
+    "mac:dev": "npm run electron:dev -w @shipme/app",
+    "android": "npm run android -w @shipme/app"
+  },
+  "devDependencies": {
+    "concurrently": "^10.0.6",
+    "typescript": "^7.0.2",
+    "vitest": "^5.0.4"
+  }
+}

@@ -1,0 +1,24 @@
+appId: id.shipme.app
+productName: Ship Me
+copyright: Copyright © 2026 Ship Me
+directories:
+  output: release
+  buildResources: build
+files:
+  - dist/**
+  - electron/**
+  - package.json
+mac:
+  category: public.app-category.business
+  icon: build/icon.png
+  target:
+    - target: dmg
+      arch: [arm64, x64]
+    - target: zip
+      arch: [arm64, x64]
+dmg:
+  title: Ship Me
+linux:
+  executableName: ship-me
+  target: dir
+publish: null

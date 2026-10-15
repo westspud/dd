@@ -1,5 +1,8 @@
 # DD Terminal
 
+> This repository also contains **[Ship Me](ship-me/README.md)**, a freight-auction app for Indonesia
+> (Android + macOS + web), in `ship-me/`.
+
 A Bloomberg-style desktop terminal starter: dockable, resizable panels and a live-updating
 watchlist/chart/news feed driven by a simulated market-data stream.
 

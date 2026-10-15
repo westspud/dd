@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Debug builds may talk to a plain-HTTP dev server: http://10.0.2.2:4000 from the emulator,
+     or your computer's LAN address from a phone on the same Wi-Fi. -->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true" />
+</network-security-config>

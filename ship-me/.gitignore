@@ -1,0 +1,5 @@
+server/data/
+app/release/
+*.db
+*.db-shm
+*.db-wal
